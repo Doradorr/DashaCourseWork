@@ -1,0 +1,40 @@
+# .NET build artifacts
+bin/
+obj/
+*.dll
+*.pdb
+*.exe
+*.cache
+*.deps.json
+*.runtimeconfig.json
+*.sourcelink.json
+*.assets.cache
+*.csproj.nuget.*
+project.assets.json
+project.nuget.cache
+*.Up2Date
+apphost
+testhost.dll
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+logs/
+*.log
+
+# Environment variables
+.env
+.env.*
+*.env
+
+
